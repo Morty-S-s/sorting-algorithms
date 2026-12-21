@@ -39,9 +39,7 @@ py main.py
 ├── README.md
 ├── Project_Requirements_and_Design.md
 ├── AI_Prompts_Log.md
-├── .gitignore
-├── src/
-│   └── main.py
+├── main.py
 └── images/
     └── interface.png
 ```
