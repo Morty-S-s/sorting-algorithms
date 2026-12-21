@@ -44,7 +44,7 @@ py main.py
 ├── AI_Prompts_Log.md
 ├── main.py
 └── images/
-    └── interface.png
+    └── screenshot_20261221_200050.png
 ```
 
 
