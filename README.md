@@ -23,13 +23,13 @@
 在项目根目录打开终端，执行：
 
 ```bash
-python src/main.py
+python main.py
 ```
 
 如果系统中 Python 命令为 `py`，也可以执行：
 
 ```bash
-py src/main.py
+py main.py
 ```
 
 ## 四、项目结构
